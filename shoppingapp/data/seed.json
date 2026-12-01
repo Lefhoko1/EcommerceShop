@@ -1,0 +1,93 @@
+{
+  "settings/shop": {
+    "name": "Lumen & Clay",
+    "kicker": "Studio homeware",
+    "topline": "Small-batch stoneware and linen — 30-day returns",
+    "eyebrow": "New season",
+    "headline": "Objects made to be used every day.",
+    "lede": "Hand-finished homeware in warm clay and deep teal glazes. Small batches, honest materials, and pieces built to outlast a trend cycle.",
+    "currency": "$",
+    "shippingMinor": 900,
+    "freeOverMinor": 15000,
+    "contact": "",
+    "blurb": "Studio homeware in teal and warm clay."
+  },
+  "products/clay-mug-300": {
+    "name": "Clay Mug, 300ml",
+    "priceMinor": 2800,
+    "stock": 24,
+    "category": "Table & kitchen",
+    "badge": "New",
+    "blurb": "Deep teal glaze, warm clay rim. Dishwasher safe.",
+    "description": "Thrown in stoneware and glazed in our house teal, with the clay left bare at the rim so you can feel the material. Holds 300ml, stacks two deep, and takes the dishwasher without dulling.",
+    "art": "mug",
+    "tone": "teal",
+    "active": true,
+    "rank": 1
+  },
+  "products/wide-serving-bowl": {
+    "name": "Wide Serving Bowl",
+    "priceMinor": 6400,
+    "stock": 9,
+    "category": "Table & kitchen",
+    "badge": "",
+    "blurb": "28cm across, speckled charcoal body.",
+    "description": "A low, generous bowl for salads and roast vegetables. The speckled charcoal body is left unglazed on the foot, so it sits quietly on a wooden table.",
+    "art": "bowl",
+    "tone": "grey",
+    "active": true,
+    "rank": 2
+  },
+  "products/linen-napkins-4": {
+    "name": "Washed Linen Napkins",
+    "priceMinor": 4200,
+    "stock": 15,
+    "category": "Linen & textiles",
+    "badge": "",
+    "blurb": "Set of four, stone-washed European flax.",
+    "description": "Four generous napkins in stone-washed European flax, hemmed by hand. They soften with every wash and take a hot iron if you like a crisp fold.",
+    "art": "linen",
+    "tone": "clay",
+    "active": true,
+    "rank": 3
+  },
+  "products/tall-stem-vase": {
+    "name": "Tall Stem Vase",
+    "priceMinor": 5800,
+    "stock": 6,
+    "category": "Light & scent",
+    "badge": "",
+    "blurb": "Narrow neck for single stems and branches.",
+    "description": "A tall vase with a narrow neck that holds a single stem upright without propping. Weighted base, matte teal glaze outside, sealed inside.",
+    "art": "vase",
+    "tone": "ink",
+    "active": true,
+    "rank": 4
+  },
+  "products/cedar-fig-candle": {
+    "name": "Cedar & Fig Candle",
+    "priceMinor": 3600,
+    "stock": 3,
+    "category": "Light & scent",
+    "badge": "",
+    "blurb": "Refillable stoneware vessel, 45-hour burn.",
+    "description": "Cedar, fig leaf and a little black pepper in a refillable stoneware vessel. Around 45 hours of burn time; refills are sold separately so the vessel stays with you.",
+    "art": "candle",
+    "tone": "clay",
+    "active": true,
+    "rank": 5
+  },
+  "products/water-jug-12": {
+    "name": "Water Jug, 1.2L",
+    "priceMinor": 7200,
+    "stock": 11,
+    "category": "Table & kitchen",
+    "badge": "",
+    "blurb": "Balanced handle, drip-free pour, stacks flat.",
+    "description": "A 1.2 litre jug with a pulled handle balanced for a full pour and a lip cut to stop drips. Equally at home with water on the table or milk at breakfast.",
+    "art": "jug",
+    "tone": "teal",
+    "active": true,
+    "rank": 6
+  }
+}
